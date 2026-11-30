@@ -2,8 +2,7 @@ name: Update Evening Stock Data
 
 on:
   schedule:
-    - cron: '12 1-15,21 * * *'
-    - cron: '42 1,9,10,11,12,13,14,15 * * *'
+    - cron: '0 0-0,0 * * *'
   workflow_dispatch:
 
 permissions:
