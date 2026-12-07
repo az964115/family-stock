@@ -10,9 +10,9 @@
     "changeRate": "-6.45%"
   },
   "brentOil": {
-    "price": "91.63",
-    "change": "+2.28",
-    "changeRate": "+2.55%"
+    "price": "93.02",
+    "change": "+0.14",
+    "changeRate": "+0.15%"
   },
   "vix": {
     "price": "21.67",
@@ -35,18 +35,18 @@
     "changeRate": "-1.48%"
   },
   "twTAIEX": {
-    "price": "40,963.46",
-    "change": "-1157.58",
-    "changeRate": "-2.75%"
+    "price": "38,886.28",
+    "change": "-2059.67",
+    "changeRate": "-5.03%"
   },
   "krKOSPI": {
-    "price": "5,241.55",
-    "change": "-250.51",
-    "changeRate": "-4.56%"
+    "price": "5,209.57",
+    "change": "-24.34",
+    "changeRate": "-0.47%"
   },
   "BTC": {
-    "price": "43,945.54",
-    "change": "+918.22",
-    "changeRate": "+2.13%"
+    "price": "48,002.01",
+    "change": "+1609.31",
+    "changeRate": "+3.47%"
   }
 }
