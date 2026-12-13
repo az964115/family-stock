@@ -10,9 +10,9 @@
     "changeRate": "+4.22%"
   },
   "brentOil": {
-    "price": "84.77",
-    "change": "-3.28",
-    "changeRate": "-3.73%"
+    "price": "83.04",
+    "change": "-5.01",
+    "changeRate": "-5.69%"
   },
   "vix": {
     "price": "23.25",
@@ -45,8 +45,8 @@
     "changeRate": "-5.70%"
   },
   "BTC": {
-    "price": "47,869.53",
-    "change": "+935.51",
-    "changeRate": "+1.99%"
+    "price": "47,655.78",
+    "change": "+49.30",
+    "changeRate": "+0.10%"
   }
 }
