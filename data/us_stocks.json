@@ -6,18 +6,18 @@
   },
   "usSOX": {
     "price": "10,194.41",
-    "change": "+15.69",
+    "change": "+15.68",
     "changeRate": "+0.15%"
   },
   "brentOil": {
-    "price": "88.23",
-    "change": "+0.78",
-    "changeRate": "+0.89%"
+    "price": "90.02",
+    "change": "+2.57",
+    "changeRate": "+2.94%"
   },
   "vix": {
     "price": "17.39",
-    "change": "-2.85",
-    "changeRate": "-14.08%"
+    "change": "-3.00",
+    "changeRate": "-14.71%"
   },
   "usDJI": {
     "price": "49,574.63",
@@ -45,8 +45,8 @@
     "changeRate": "+0.15%"
   },
   "BTC": {
-    "price": "46,896.40",
-    "change": "+1197.33",
-    "changeRate": "+2.62%"
+    "price": "46,370.14",
+    "change": "-675.15",
+    "changeRate": "-1.44%"
   }
 }
