@@ -5,9 +5,9 @@
     "changeRate": "0.00%"
   },
   "usSOX": {
-    "price": "9,491.35",
-    "change": "-146.21",
-    "changeRate": "-1.52%"
+    "price": "9,339.92",
+    "change": "-151.18",
+    "changeRate": "-1.59%"
   },
   "brentOil": {
     "price": "--",
@@ -15,29 +15,29 @@
     "changeRate": "0.00%"
   },
   "vix": {
-    "price": "16.82",
-    "change": "+1.27",
-    "changeRate": "+8.17%"
+    "price": "17.69",
+    "change": "+0.88",
+    "changeRate": "+5.23%"
   },
   "usDJI": {
-    "price": "49,962.51",
-    "change": "-491.90",
-    "changeRate": "-0.97%"
+    "price": "49,520.78",
+    "change": "-442.17",
+    "changeRate": "-0.88%"
   },
   "usIXIC": {
-    "price": "24,729.82",
-    "change": "-206.13",
-    "changeRate": "-0.83%"
+    "price": "24,493.17",
+    "change": "-234.30",
+    "changeRate": "-0.95%"
   },
   "usGSPC": {
-    "price": "7,331.44",
-    "change": "-61.94",
-    "changeRate": "-0.84%"
+    "price": "7,265.61",
+    "change": "-65.91",
+    "changeRate": "-0.90%"
   },
   "twTAIEX": {
-    "price": "38,920.57",
-    "change": "-161.66",
-    "changeRate": "-0.41%"
+    "price": "38,835.27",
+    "change": "-246.96",
+    "changeRate": "-0.63%"
   },
   "krKOSPI": {
     "price": "5,177.80",
@@ -45,8 +45,8 @@
     "changeRate": "-0.91%"
   },
   "BTC": {
-    "price": "51,297.99",
-    "change": "+1350.05",
-    "changeRate": "+2.70%"
+    "price": "49,089.91",
+    "change": "-225.85",
+    "changeRate": "-0.46%"
   }
 }
